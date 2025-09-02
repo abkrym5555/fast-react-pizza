@@ -7,12 +7,15 @@ function AppLayout() {
   const { state } = useNavigation();
 
   return (
-    <div className="layout ">
+    <div className="grid grid-rows-[auto_1fr_auto] h-screen ">
       {state === "loading" && <Loader />}
       <Header />
-      <main>
-        <Outlet />
-      </main>
+
+      <div className="overflow-scroll">
+        <main className=" max-w-3xl  mx-auto">
+          <Outlet />
+        </main>
+      </div>
       <CartOverview />
     </div>
   );
