@@ -5,7 +5,7 @@ import MenuItem from "./MenuItem";
 function Menu() {
   const data = useLoaderData();
   return (
-    <ul>
+    <ul className="divide-y divide-stone-200 px-2">
       {data.map((pizza) => (
         <MenuItem pizza={pizza} key={pizza.id} />
       ))}

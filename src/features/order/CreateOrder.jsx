@@ -81,7 +81,7 @@ function CreateOrder() {
         <div>
           <input type="hidden" name="cart" value={JSON.stringify(cart)} />
 
-          <Button disabled={state === "submitting"}>
+          <Button type="primary" disabled={state === "submitting"}>
             {state === "submitting" ? "placing order" : "Order now"}
           </Button>
         </div>
