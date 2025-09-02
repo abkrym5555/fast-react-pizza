@@ -7,9 +7,8 @@ function AppLayout() {
   const { state } = useNavigation();
 
   return (
-    <div className="layout">
+    <div className="layout ">
       {state === "loading" && <Loader />}
-      <h1 >hii tailwind</h1>
       <Header />
       <main>
         <Outlet />
