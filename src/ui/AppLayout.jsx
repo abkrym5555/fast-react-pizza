@@ -9,7 +9,7 @@ function AppLayout() {
   return (
     <div className="layout">
       {state === "loading" && <Loader />}
-
+      <h1 >hii tailwind</h1>
       <Header />
       <main>
         <Outlet />
