@@ -45,5 +45,8 @@ export const getCart = (state) => state.cart.cart;
 export const getTotalQuantity = (state) =>
   state.cart.cart.reduce((acc, item) => acc + item.quantity, 0);
 
+export const getQuantityById = (id) => (state) =>
+  state.cart.cart.find((item) => item.pizzaId === id)?.quantity ?? 0;
+
 export const getTotalPrice = (state) =>
   state.cart.cart.reduce((acc, item) => acc + item.totalPrice, 0);

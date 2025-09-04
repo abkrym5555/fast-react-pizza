@@ -10,6 +10,7 @@ function Cart() {
   const userName = useSelector((state) => state.user.userName);
   const cart = useSelector(getCart);
   const dispatch = useDispatch();
+
   function handelClearCart() {
     dispatch(clearCart());
   }
@@ -30,7 +31,7 @@ function Cart() {
         <Button type="primary" to="/order/new">
           Order pizzas
         </Button>
-        <Button type="secondary" onClick={handelClearCart}>
+        <Button type="secondary" o nClick={handelClearCart}>
           clear cart
         </Button>
       </div>
