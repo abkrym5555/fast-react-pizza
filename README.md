@@ -41,8 +41,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/abkrym5555/fast-react-pizza](https://github.com/abkrym5555/fast-react-pizza)
+- Live Site URL: [https://fastpizzaproje.netlify.app/](https://fastpizzaproje.netlify.app/)
 
 ## My process
 
