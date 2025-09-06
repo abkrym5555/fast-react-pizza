@@ -72,5 +72,5 @@ will learn more and more about react and how it work
 
 ## Author
 
-- Linkedin - [mohamed-abdalkreim](www.linkedin.com/in/mohamed-abdalkreim-8b42bb2ab)
+- Linkedin - [mohamed-abdalkreim](https://www.linkedin.com/in/mohamed-abdalkreim-8b42bb2ab/)
 - Twitter - [@MAbdalkreim](https://x.com/MAbdalkreim)
