@@ -8,6 +8,7 @@ import CreateOrder, { action as formOrder } from "./features/order/CreateOrder";
 import Order, { loader as orderLoader } from "./features/order/Order";
 import AppLayout from "./ui/AppLayout";
 import Error from "./ui/Error";
+import { action as updataOrderAction } from "./features/order/UpdataOrder";
 
 const router = createBrowserRouter([
   {
@@ -27,6 +28,7 @@ const router = createBrowserRouter([
         element: <Order />,
         loader: orderLoader,
         errorElement: <Error />,
+        action: updataOrderAction,
       },
       { path: "/order/new", element: <CreateOrder />, action: formOrder },
     ],

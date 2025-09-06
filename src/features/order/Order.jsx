@@ -10,6 +10,7 @@ import {
 
 import OrderItem from "./OrderItem";
 import { useEffect } from "react";
+import UpdataOrder from "./UpdataOrder";
 
 function Order() {
   const fetcher = useFetcher();
@@ -98,6 +99,7 @@ function Order() {
           To pay on delivery: {formatCurrency(orderPrice + priorityPrice)}
         </p>
       </div>
+      {!priority && <UpdataOrder order={order} />}
     </div>
   );
 }
